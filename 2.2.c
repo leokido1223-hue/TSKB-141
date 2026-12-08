@@ -2,8 +2,27 @@
 #include <math.h>
 #include <float.h>
 
+/*
+*@brief считывание с клавиатуры числа с плавающей точкой
+*@return введённое число
+*/
+
 double getDouble();
+
+/*
+*@brief считает значение функции
+*@param a - значение параметра a
+*@peram x - значение параметра x
+*@return значение функции
+*/
+
 double f(const double a,const double x);
+
+
+/*
+*@brief точка входа в программу
+*@return 0, если программа выполнена корректно, иначе не 0
+*/
 
 int main()
 {
