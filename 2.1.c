@@ -6,7 +6,7 @@
 * @param a - значение параметра a
 * @param b - значение параметра b
 * @param c - значение параметра c
-* @return 0, если программа выполнена корректно, иначе не 0
+* @return вывод чисел a,b,c в порядке возрастания и убывания
 */
 
 void printAnswer(const double a, const double b, const double c);
