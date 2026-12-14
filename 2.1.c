@@ -12,7 +12,8 @@
 void printAnswer(const double a, const double b, const double c);
 
 /*
-*@brief считывание с клавиатуры числа с плавающей точкой
+*@brief считывание с клавиатуры числа с плавающей точкой и проверяет ввод
+*@param message - значение параметра message
 *@return введённое число
 */
 
@@ -33,17 +34,25 @@ int main()
 }
 
 
-double GetValue()
+double getValue(const char* message)
 {
+    if (message != NULL)
+    {
+        printf("%s\n", message);
+    }
     double value = 0;
-    scanf_s("%lf", &value);
+    if (scanf("%lf", &value) != 1)
+    {
+        printf("Input error");
+        exit(1);
+    }
     return value;
 }
 
 void printAnswer(const double a, const double b, const double c)
 {
-    if (a > b && a > c) {
-        if (b > c) {
+    if (a >= b && a >= c) {
+        if (b >= c) {
             printf("Decline: %.2lf, %.2lf, %.2lf", a, b, c);
             printf("Increase: %.2lf, %.2lf, %.2lf", c, b, a);
         }
@@ -52,8 +61,8 @@ void printAnswer(const double a, const double b, const double c)
             printf("Increase: %.2lf, %.2lf, %.2lf", b, c, a);
         }
     }
-    else if (b > a && b > c) {
-        if (a > c) {
+    else if (b >= a && b >= c) {
+        if (a >= c) {
             printf("Decline: %.2lf, %.2lf, %.2lf", b, a, c);
             printf("Increase: %.2lf, %.2lf, %.2lf", c, a, b);
         }
@@ -62,8 +71,8 @@ void printAnswer(const double a, const double b, const double c)
             printf("Increase: %.2lf, %.2lf, %.2lf", a, c, b);
         }
     }
-    else if (c > a && c > b) {
-        if (a > b) {
+    else if (c >= a && c >= b) {
+        if (a >= b) {
             printf("Decline: %.2lf, %.2lf, %.2lf", c, a, b);
             printf("Increase: %.2lf, %.2lf, %.2lf", b, a, c);
         }
