@@ -86,12 +86,16 @@ int main()
     return 0;
 }
 
-double GetValue()
+double getValue(const char* message)
 {
-    double value = 0;
-    if (!scanf("%lf", &value))
+    if (message != NULL)
     {
-        printf("Error: incorrect value");
+        printf("%s\n", message);
+    }
+    double value = 0;
+    if (scanf("%lf", &value) != 1)
+    {
+        printf("Input error");
         exit(1);
     }
     return value;
