@@ -49,7 +49,7 @@ void printIncrease(const double x)
         double a = sin(x);
         double b = cos(x);
         double c = log(x);
-        if (a > b && a > c) {
+        if (a >= b && a >= c) {
             if (b > c) {
                 printf("Increase: ln(x)=%.2lf, cos(x)=%.2lf, sin(x)=%.2lf", c, b, a);
             }
@@ -57,7 +57,7 @@ void printIncrease(const double x)
                 printf("Increase: cos(x)=%.2lf, ln(x)=%.2lf, sin(x)=%.2lf", b, c, a);
             }
         }
-        else if (b > a && b > c) {
+        else if (b >= a && b >= c) {
             if (a > c) {
                 printf("Increase: ln(x)=%.2lf, sin(x)=%.2lf, cos(x)=%.2lf", c, a, b);
             }
@@ -65,7 +65,7 @@ void printIncrease(const double x)
                 printf("Increase: sin(x)=%.2lf, ln(x)=%.2lf, cos(x)=%.2lf", a, c, b);
             }
         }
-        else if (c > a && c > b) {
+        else if (c >= a && c >= b) {
             if (a > b) {
                 printf("Increase: ln(x)=%.2lf, sin(x)=%.2lf, cos(x)=%.2lf", b, a, c);
             }
