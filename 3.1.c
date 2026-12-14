@@ -66,7 +66,7 @@ int main()
             }
         else
             {
-                printf("x = %.1y is not define\n");
+                printf("x = %.1lf, y is not define\n", x);
             }
         x+=step;
         c++;
@@ -110,7 +110,7 @@ void checkStep(const double step)
 
 bool isOOF(const double x)
 {
-    return (fabs(x)>=FLT_EPSILON);
+    return (x>=FLT_EPSILON);
 }
 
 double getY(const double x)
