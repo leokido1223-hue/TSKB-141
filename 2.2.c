@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <math.h>
 #include <float.h>
+#include <stdlib.h>
 
 /*
 *@brief считывание с клавиатуры числа с плавающей точкой
@@ -26,7 +27,7 @@ double f(const double a,const double x);
 
 int main()
 {
-    double a = 2.5;
+    const double a = 2.5;
     double x = getDouble();
     printf("y = %lf", f(a,x));
     return 0;
@@ -44,7 +45,7 @@ double f(const double a,const double x)
         }
     else if (x>0.5)
         {
-            return (sqrt(pow(a,2)*x)-1);
+            return sqrt(pow(a,2)*x-1);
         }
 }
 
